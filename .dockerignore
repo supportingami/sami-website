@@ -25,7 +25,12 @@ frontend/.env
 
 .dockerignore
 docker-compose.yml
-service-account.json
+
+# Never bake service account keys or env files into Docker images
+**/service-account.json
+**/*service*account*.json
+**/.env
+**/.env.*
 
 
 # Ignore all node_modules
